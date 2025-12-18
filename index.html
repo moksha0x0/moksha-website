@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohamed Kotb - Python & Web Developer Portfolio. Specializing in Backend, Linux, and Modern Web Technologies.">
+    <meta name="keywords" content="Mohamed Kotb, Python Developer, Web Developer, Linux, Portfolio, Backend, Frontend">
+    <meta name="author" content="Mohamed Kotb">
+    <title>Mohamed Kotb | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-content">
+            <h1 class="logo">MK.</h1>
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="home">Home</a></li>
+                <li><a href="#about" data-i18n="about">About</a></li>
+                <li><a href="#skills" data-i18n="skills">Skills</a></li>
+                <li><a href="#projects" data-i18n="projects">Projects</a></li>
+                <li><a href="#contact" data-i18n="contact">Contact</a></li>
+            </ul>
+            <button id="lang-btn" class="lang-btn">
+                <i class="fa-solid fa-globe"></i> <span id="lang-text">عربي</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text" data-aos="fade-right">
+                <h3 data-i18n="hello">Hello, I'm</h3>
+                <h1 class="name">Mohamed Kotb</h1>
+                <h2 class="typing-text"><span data-i18n="role">Python & Web Developer</span></h2>
+                <p data-i18n="hero_desc">Professional developer specializing in Python, Web Development, and Linux environments. Building robust and scalable solutions.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+                <a href="#contact" class="btn" data-i18n="hire_me">Hire Me</a>
+            </div>
+            <div class="hero-img" data-aos="fade-left">
+                <div class="img-box">
+                    <img src="m.png" alt="Mohamed Kotb">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about_me" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-card" data-aos="zoom-in">
+                    <i class="fa-solid fa-user-astronaut"></i>
+                    <h3 data-i18n="age_title">Age</h3>
+                    <p>20 <span data-i18n="years">Years</span></p>
+                </div>
+                <div class="about-text-box" data-aos="fade-up" data-aos-delay="200">
+                    <p data-i18n="about_desc">
+                        I am a passionate 20-year-old software developer with a deep love for coding and technology. 
+                        My journey involves mastering Python for backend logic, creating stunning web interfaces, 
+                        and optimizing workflows using Linux. I strive for clean code and efficient performance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-i18n="my_skills" data-aos="fade-up">My Skills</h2>
+            <div class="skills-grid">
+                <!-- Python -->
+                <div class="skill-card" data-aos="flip-left">
+                    <i class="fa-brands fa-python" style="color: #3776AB;"></i>
+                    <h3>Python</h3>
+                    <p data-i18n="python_desc">Backend development, Scripting, Automation.</p>
+                    <div class="skill-tags">
+                        <span>Django</span>
+                        <span>Flask</span>
+                        <span>Pandas</span>
+                    </div>
+                </div>
+                <!-- Web Dev -->
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="100">
+                    <i class="fa-solid fa-code" style="color: #E34F26;"></i>
+                    <h3 data-i18n="web_dev">Web Dev</h3>
+                    <p data-i18n="web_desc">HTML, CSS, JavaScript, Modern Frameworks.</p>
+                    <div class="skill-tags">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Tailwind</span>
+                    </div>
+                </div>
+                <!-- Linux -->
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="200">
+                    <i class="fa-brands fa-linux" style="color: #FCC624;"></i>
+                    <h3>Linux</h3>
+                    <p data-i18n="linux_desc">System Administration, Bash Scripting, Terminal.</p>
+                    <div class="skill-tags">
+                        <span>Bash</span>
+                        <span>Git</span>
+                        <span>Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title" data-i18n="projects" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="proj1_title">Automation Bot</h3>
+                        <p data-i18n="proj1_desc">A Python script to automate daily tasks and file management.</p>
+                        <a href="#" class="project-link"><i class="fa-brands fa-github"></i> View Code</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="proj2_title">E-Commerce Site</h3>
+                        <p data-i18n="proj2_desc">Full-stack web application built with Django and React.</p>
+                        <a href="#" class="project-link"><i class="fa-brands fa-github"></i> View Code</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-terminal"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="proj3_title">Linux Tool</h3>
+                        <p data-i18n="proj3_desc">CLI tool for system monitoring and resource management.</p>
+                        <a href="#" class="project-link"><i class="fa-brands fa-github"></i> View Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact" data-aos="fade-up">Contact Me</h2>
+            <div class="contact-container" data-aos="zoom-in">
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" required placeholder=" ">
+                        <label data-i18n="form_name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" required placeholder=" ">
+                        <label data-i18n="form_email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" required placeholder=" "></textarea>
+                        <label data-i18n="form_message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn submit-btn" data-i18n="send_msg">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Mohamed Kotb. <span data-i18n="rights">All Rights Reserved.</span></p>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
